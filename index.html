@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="icon" type="video/png" href="video/logo-2.0.png">
+
+</head>
+
+<body>
+    <video class="bg-video" autoplay muted loop>
+        <source src="video/back.mp4" type="video/mp4">
+    </video>
+    <div class="main">
+        <div class="overlay">
+            <div class="title">Countdown! We're launching soon!</div>
+            <div class="title" id="enddate">June 20 2026 20:09 PM</div>
+            <div class="col">
+                <div>
+                    <input type="text"readonly value="0">
+                    <br>
+                    <label for="days">Days</label>
+                </div>
+                <div>
+                    <input type="text" readonly value="0">
+                    <br>
+                    <label for="hours">Hours</label>
+                </div>
+                <div>
+                    <input type="text" readonly value="0">
+                    <br>
+                    <label for="minutes">Minutes</label>
+                </div>
+                <div>
+                    <input type="text" readonly value="0">
+                    <br>
+                    <label for="seconds">Seconds</label>
+                </div>
+            </div>
+            <div class="quotes"><p>Every second counts. Make it meaningful.</p></div>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
